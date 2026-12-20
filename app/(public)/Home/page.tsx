@@ -105,7 +105,7 @@ const Home = () => {
                 <div className="absolute left-6 md:left-30 top-30 md:top-40 xl:top-40">
                   <h3>
                     <span className="font-bold text-amber-400 text-3xl md:text-7xl xl:text-8xl">
-                      2026
+                      2027
                     </span>
                     <br />
                     <span className="font-bold text-black text-2xl/8 md:text-5xl/15 xl:text-7xl/20">
